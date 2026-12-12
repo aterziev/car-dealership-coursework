@@ -1,0 +1,13 @@
+# Copy this file to "db.properties" (same folder as this file, the project root)
+# and fill in your own values. db.properties is listed in .gitignore, so your
+# password is NOT uploaded to GitHub.
+#
+# Your own laptop (SQL Server Express):  server=localhost
+#   If it does not connect, try  server=localhost:1433
+#   or, for the named instance,  server=localhost\\SQLEXPRESS
+# University lab computer:                server=INF-2067-01
+
+server=localhost
+database=cardealership
+user=sa
+password=PUT_YOUR_SA_PASSWORD_HERE

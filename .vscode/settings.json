@@ -1,0 +1,11 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\Angel\\Desktop\\osn\\libraries\\sqljdbc_13.6\\enu\\jars\\mssql-jdbc-13.6.3.jre8.jar",
+        "c:\\Users\\Angel\\Desktop\\osn\\libraries\\sqljdbc_13.6\\enu\\jars\\mssql-jdbc-13.6.3.jre8-javadoc.jar",
+        "c:\\Users\\Angel\\Desktop\\osn\\libraries\\sqljdbc_13.6\\enu\\jars\\mssql-jdbc-13.6.3.jre8-sources.jar",
+        "c:\\Users\\Angel\\Desktop\\osn\\libraries\\sqljdbc_13.6\\enu\\jars\\mssql-jdbc-13.6.3.jre11.jar",
+        "c:\\Users\\Angel\\Desktop\\osn\\libraries\\sqljdbc_13.6\\enu\\jars\\mssql-jdbc-13.6.3.jre11-javadoc.jar",
+        "c:\\Users\\Angel\\Desktop\\osn\\libraries\\sqljdbc_13.6\\enu\\jars\\mssql-jdbc-13.6.3.jre11-sources.jar"
+    ]
+}

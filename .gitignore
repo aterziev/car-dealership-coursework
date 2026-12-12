@@ -1,0 +1,7 @@
+# Real database credentials - never commit this file
+db.properties
+
+# Compiled output
+bin/
+out/
+*.class
